@@ -1,0 +1,21 @@
+{
+  "name": "LexiScan",
+  "short_name": "LexiScan",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080612",
+  "theme_color": "#7c3aed",
+  "icons": [
+    {
+      "src": "logo-mark.svg",
+      "sizes": "64x64",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "logo-full.svg",
+      "sizes": "210x44",
+      "type": "image/svg+xml"
+    }
+  ]
+}
+
